@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#gameCanvas {
+    background: #4caf50;
+    border: 3px solid #000;
+    image-rendering: pixelated;
+}
+
+* {
+    user-select: none;
+}
